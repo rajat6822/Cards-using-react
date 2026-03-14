@@ -1,0 +1,9 @@
+.cards{
+    height: 80vh;
+    width: 90vw;
+    position: absolute;
+    top: 90px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
